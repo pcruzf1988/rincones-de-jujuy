@@ -1,0 +1,287 @@
+/* reset de css */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Selector + propiedad + valor */
+nav {
+    display: flex;
+    justify-content: center;
+    font-family: "Montserrat Alternates";
+    width: 100%;
+}
+.menu {
+    display: flex;
+    justify-content: space-around;
+}
+ul {
+    display: flex;
+    justify-content: space-evenly;
+    width: 80%;
+}
+
+.menu a {
+    text-transform: uppercase;
+}
+
+a{
+    text-decoration: none;
+    cursor: pointer;
+    color: #962C06;
+}
+
+li{
+    list-style: none;
+    margin: 10px;
+}
+
+body {
+    font-family: "Montserrat Alternates"
+}
+
+h1 {
+    color: #962C06;
+    font-size: 54px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-weight: 300;
+}
+
+h2 {
+    color: #962C06;
+    font-size: 40px;
+    text-align: center;
+}
+
+h3 {
+    color: #FF6D00;
+    font-size: 21px;
+    text-align: center;
+
+}
+
+p {
+    font-size: 20px;
+    color: #962C06;
+    text-align: center;
+}
+
+.header_sustentabilidad p {
+    font-size: 20px;
+    text-align: center;
+    color: #FF6D00;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+}
+
+.hero {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.7)), url(recursos/IMG_3425.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 60px 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+
+footer {
+    display: flex;
+    background-color: #962C06;
+    flex-direction: row;
+    justify-content: end;
+    align-items: center;
+}
+
+footer p {
+    display: flex;
+    margin: 10px;
+
+    padding: 10px;
+    color: white;
+}
+
+
+
+.alimentacion {
+    padding: 20px;
+    width: 504px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.alimentacion h3 {
+    justify-content: center;
+}
+
+.reciclaje {
+    padding: 20px;
+    width: 504px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.agua {
+    padding: 20px;
+    width: 504px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.iconos_sustentabilidad {
+    display: flex;
+    padding: 20px;
+    
+}
+
+
+
+.donde-estamos {
+    
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    align-items: center;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.7)), url(recursos/IMG_3428.jpg);
+    background-position: center;
+    background-size: cover;
+
+}
+
+.boton-como-llegar {
+    display: flex;
+    justify-content: center;
+    border: none;
+    font-family: "Montserrat Alternates" ;
+    background-color: #962C06;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+    margin: 30px;
+}
+
+.mapa-google {
+    display: flex;
+    justify-content: center;
+}
+
+
+
+.grid-container {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+     "header"
+     "main"
+     "footer";
+
+}
+
+.formulario-contacto {
+    font-family: "Montserrat Alternates";
+    padding: 50px;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7)), url(recursos/IMG_3341.jpg);
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+
+}
+
+.formulario-contacto p {
+    padding: 30px;
+    color: white;
+    text-align: center;
+}
+
+.formulario-contacto button {
+    margin: 20px;
+    padding: 10px;
+    border-radius: 10%;
+    border-style: none;
+    font-family: "Montserrat Alternates";
+    cursor: pointer;
+    text-transform: uppercase;
+    color: #962C06;
+}
+
+.formulario-contacto button :hover {
+    background-color: #962C06;
+    color: white;
+}
+
+.pax-area {
+    display: flex;
+    max-width: 800px;
+    min-width: 400px;
+    max-height: 200px;
+    min-height: 100px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.fechas-area {
+    display: flex;
+    max-width: 800px;
+    min-width: 400px;
+    max-height: 200px;
+    min-height: 100px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.contacto-area {
+    display: flex;
+    max-width: 800px;
+    min-width: 400px;
+    max-height: 30px;
+    min-height: 30px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.nombre-area {
+    display: flex;
+    max-width: 800px;
+    min-width: 400px;
+    max-height: 30px;
+    min-height: 30px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+input {
+    padding: 10px;
+    font-family: "Montserrat Alternates";
+    font-size: medium;
+}
+
+
+
+.card {
+    border-color: #962C06;
+}
+
+.card h4 {
+    color: #FF6D00;
+}
